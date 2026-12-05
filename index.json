@@ -1,0 +1,150 @@
+{
+ "schema": "civic-perks.osm-places/country/1/index",
+ "country": {
+  "iso": "AR",
+  "name": "Argentina"
+ },
+ "at": "2026-12-05T07:48:33Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 281675,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 11182,
+   "bytes": 899774
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 11084,
+   "bytes": 899730
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 11179,
+   "bytes": 899817
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 11079,
+   "bytes": 899772
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 10920,
+   "bytes": 899801
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 11314,
+   "bytes": 899817
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 11356,
+   "bytes": 899786
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 11562,
+   "bytes": 899778
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 11482,
+   "bytes": 899801
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 11627,
+   "bytes": 899776
+  },
+  {
+   "file": "places/part-0011.json",
+   "count": 11764,
+   "bytes": 899792
+  },
+  {
+   "file": "places/part-0012.json",
+   "count": 11804,
+   "bytes": 899747
+  },
+  {
+   "file": "places/part-0013.json",
+   "count": 11782,
+   "bytes": 899734
+  },
+  {
+   "file": "places/part-0014.json",
+   "count": 11126,
+   "bytes": 899748
+  },
+  {
+   "file": "places/part-0015.json",
+   "count": 11204,
+   "bytes": 899798
+  },
+  {
+   "file": "places/part-0016.json",
+   "count": 11362,
+   "bytes": 899760
+  },
+  {
+   "file": "places/part-0017.json",
+   "count": 10946,
+   "bytes": 899744
+  },
+  {
+   "file": "places/part-0018.json",
+   "count": 10869,
+   "bytes": 899762
+  },
+  {
+   "file": "places/part-0019.json",
+   "count": 11148,
+   "bytes": 899835
+  },
+  {
+   "file": "places/part-0020.json",
+   "count": 10851,
+   "bytes": 899776
+  },
+  {
+   "file": "places/part-0021.json",
+   "count": 10578,
+   "bytes": 899791
+  },
+  {
+   "file": "places/part-0022.json",
+   "count": 10698,
+   "bytes": 899763
+  },
+  {
+   "file": "places/part-0023.json",
+   "count": 11019,
+   "bytes": 899755
+  },
+  {
+   "file": "places/part-0024.json",
+   "count": 10321,
+   "bytes": 899792
+  },
+  {
+   "file": "places/part-0025.json",
+   "count": 10493,
+   "bytes": 899756
+  },
+  {
+   "file": "places/part-0026.json",
+   "count": 2925,
+   "bytes": 248564
+  }
+ ],
+ "bytes": 22742969,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "repository": "civic-perks-osm-ar",
+ "repositoryOf": 1,
+ "repositoryIndex": 1
+}
