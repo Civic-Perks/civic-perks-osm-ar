@@ -1,10 +1,10 @@
 {
- "schema": "civic-perks.osm-places/country/1/index",
+ "schema": "civic-perks.osm-places/country/2/index",
  "country": {
   "iso": "AR",
   "name": "Argentina"
  },
- "at": "2026-12-05T07:48:33Z",
+ "at": "2026-12-05T08:05:35Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -144,6 +144,39 @@
  "bytes": 22742969,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 53830,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 12349,
+    "bytes": 899791
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 12373,
+    "bytes": 899784
+   },
+   {
+    "file": "cities/part-0003.json",
+    "count": 12169,
+    "bytes": 899738
+   },
+   {
+    "file": "cities/part-0004.json",
+    "count": 11563,
+    "bytes": 899746
+   },
+   {
+    "file": "cities/part-0005.json",
+    "count": 5376,
+    "bytes": 404955
+   }
+  ],
+  "bytes": 4004014,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
  "repository": "civic-perks-osm-ar",
  "repositoryOf": 1,
  "repositoryIndex": 1
